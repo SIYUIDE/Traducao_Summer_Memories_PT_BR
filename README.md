@@ -1,8 +1,8 @@
-# 📖 Tradução Summer Memories — PT-BR
+# 📖 Tradução Summer Memories  PT-BR
 
 Tradução completa em português do Brasil para o jogo **Summer Memories**, com a maior parte dos textos já revisada e corrigida. O projeto busca oferecer uma experiência mais clara, natural e agradável de leitura, mantendo fielmente o sentido original e facilitando a compreensão de diálogos, menus e descrições.
 
-> ⚠️ **Aviso importante:** Esta é apenas uma tradução (mod) feita por fãs. **É obrigatório possuir uma cópia legítima do jogo original.** O jogo pode ser adquirido na **Steam** ou no site oficial da **Kagura Games**. Não incentivamos, distribuímos ou apoiamos qualquer forma de pirataria — sem o jogo original, esta tradução não tem utilidade.
+> ⚠️ **Aviso importante:** Esta é apenas uma tradução (mod) feita por fãs. **É obrigatório possuir uma cópia legítima do jogo original.** O jogo pode ser adquirido na **Steam** ou no site oficial da **Kagura Games**. Não incentivamos, distribuímos ou apoiamos qualquer forma de pirataria sem o jogo original, esta tradução não tem utilidade.
 
 ---
 
@@ -39,7 +39,7 @@ Tradução completa em português do Brasil para o jogo **Summer Memories**, com
 
 A maior parte dos arquivos já está traduzida e revisada, mas o projeto continua em andamento: ainda há trechos a corrigir, textos a melhorar e conteúdo a acrescentar, sempre com o objetivo de deixar tudo mais claro, natural e agradável de ler, sem perder o sentido original e facilitando a compreensão.
 
-Se você encontrar algum erro de português, termo estranho ou trecho mal adaptado, **entre em contato** — seu feedback é muito bem-vindo e ajuda a melhorar o projeto.
+Se você encontrar algum erro de português, termo estranho ou trecho mal adaptado, **entre em contato**  seu feedback é muito bem-vindo e ajuda a melhorar o projeto.
 
 ---
 
@@ -66,16 +66,16 @@ Se você encontrar algum erro de português, termo estranho ou trecho mal adapta
 
 1. Apague os arquivos da tradução da pasta do jogo.
 2. Restaure os arquivos originais a partir do backup que você fez ou use a opção **“Verificar integridade dos arquivos”** na Steam.
-3. Pronto — o jogo voltará ao idioma original.
+3. Pronto  o jogo voltará ao idioma original.
 
 ---
 
 ## 🚧 Status da tradução
 
-- [x] Tradução principal concluída — **96%**
+- [x] Tradução principal concluída  **96%**
 - [x] Maior parte dos textos revisada
-- [ ] Revisão final de português — em andamento
-- [ ] Organização e formatação dos textos — **84%**
+- [ ] Revisão final de português  em andamento
+- [ ] Organização e formatação dos textos  **84%**
 - [ ] Ajustes de naturalidade e fluidez
 - [ ] Acrescentar conteúdo restante
 
@@ -116,7 +116,7 @@ Tem dúvidas, sugestões ou quer reportar algo? Entre em contato:
 ## 🙏 Créditos
 
 - **Tradução e revisão:** *(seu nome / sua equipe)*
-- **Jogo original:** © **Kagura Games** — todos os direitos reservados.
+- **Jogo original:** © **Kagura Games**  todos os direitos reservados.
 - **Ferramentas utilizadas:** *(liste aqui as ferramentas, se quiser)*
 
 ---
